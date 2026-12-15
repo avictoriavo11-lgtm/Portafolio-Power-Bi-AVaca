@@ -42,7 +42,7 @@ Busca esta sección cerca del inicio del archivo (se llama **Hero**):
 
 ```html
 <!-- CAMBIAR: Nombre completo -->
-<h1>John Doe</h1>
+<h1>Ana Victoria Vaca</h1>
 
 <!-- CAMBIAR: Título profesional -->
 <p class="subtitle">Título profesional</p>
